@@ -5,3 +5,5 @@ __pycache__/
 *.ilean
 *.olean.*
 *.pdf
+!/chua-period-doubling.pdf
+*.tex

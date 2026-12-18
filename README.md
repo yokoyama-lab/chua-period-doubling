@@ -1,6 +1,6 @@
 # 安全制御された Chua 回路の超臨界周期倍化
 
-[Overleaf で証明を読む](https://www.overleaf.com/project/6b042433eb092014e04eed65)（`chua-period-doubling.pdf`・7ページ・要閲覧権限） · [LaTeX 原稿](proof.tex) · [臨界点の証明書](supplement/flip_certificate.json) · [詳しい検算手順](supplement/README.md)
+[証明を読む（PDF・7ページ）](chua-period-doubling.pdf) · [臨界点の証明書](supplement/flip_certificate.json) · [詳しい検算手順](supplement/README.md)
 
 [潮俊光による電子情報通信学会技術研究報告 NLP2025-150](https://ken.ieice.org/ken/paper/202603191ctE/) の図6を出発点に、安全境界 $H_z=-3.17$ と $A_3=0$ を固定し、ゲイン $\lambda=A_1$ を15から15.3まで上げる。図6の周期軌道はどこで安定性を失い、その先にどんな振動が現れるかを調べた。
 
@@ -33,16 +33,4 @@ python3 -B -S supplement/audit_certificates.py \
 - 査読前の計算機援用証明。Lean 4 の形式化は安全性、区間演算、射撃法の一部などを対象とする。定理全体の判定には本文の数学的議論と Python による区間検算を使う。
 - 初版では上の4件を再計算し、全区間については保存記録の整合性を確認した。全区間の区間演算と Lean のビルドは今回再実行していない。全区間の再生手順は [検算ファイルの説明](supplement/README.md) にある。
 - [以前の全域検算記録](supplement/VERIFICATION.md) にある `continuation.py` の SHA-256 は `b3f9aa09338fb71f834a5769031c639076032cefde54c8d9ea1971f71bea02bc`。初版に収録した [同名のファイル](supplement/continuation.py) は `b229da702be4ecfee75f204df90c699b5c934b59267c78bb13937749624f26b4`。両版の同等性は未確認。臨界点と三次係数の検算はこの継続検証器に依存しない。
-- 原稿は元の研究用原稿の第1〜6節と参考文献を独立して組版したもの。ソースの根拠コメント中の `96dd1c1` は移管元のコミットを指す。`figure6_basin_certificate.json` のコマンド記録に含まれる出力先はファイル名だけにした。
-
-## PDF の再作成
-
-PDF は Overleaf に保管する。ここから再作成する場合は、収録済みの数値データと gnuplot（pdfcairo）、upLaTeX、dvipdfmx を使う。
-
-```sh
-mkdir -p build
-gnuplot plot-branches.gp
-uplatex -interaction=nonstopmode -halt-on-error -output-directory=build proof.tex
-uplatex -interaction=nonstopmode -halt-on-error -output-directory=build proof.tex
-dvipdfmx -q -o build/chua-period-doubling.pdf build/proof.dvi
-```
+- 証明PDFは研究用原稿の第1〜6節と参考文献を独立して組版したもの。`figure6_basin_certificate.json` のコマンド記録に含まれる出力先はファイル名だけにした。
