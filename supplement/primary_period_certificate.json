@@ -1,0 +1,17 @@
+{
+  "quantity": "period",
+  "range": [
+    "15",
+    "153/10"
+  ],
+  "source_branch_sha256": "0787f1abc2592703f2013ffbeec41bd9904cd15ffa76a2aa90c89c1c0b57ab38",
+  "candidate_slabs_executed": 193,
+  "pieces_executed": 193,
+  "counterexamples": [],
+  "unresolved": [],
+  "status": "complete",
+  "T_prime": [
+    "469949393/10000000000",
+    "23849389317/125000000000"
+  ]
+}

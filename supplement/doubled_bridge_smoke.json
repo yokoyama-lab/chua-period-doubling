@@ -1,0 +1,120 @@
+{
+  "trials": [
+    {
+      "path": "mid.ndjson",
+      "purpose": "256-cell exploratory mesh; one interior cell with anchors omitted",
+      "exit_code": 0,
+      "completed": true,
+      "cells": [
+        {
+          "status": "certified",
+          "index": 127,
+          "endpoints": [
+            "544891678640348903833569329900085610434280385293962252267/803469022129495137770981046170581301261101496891396417650688",
+            "4287468935079782926133698764907858528648627563097766549/6277101735386680763835789423207666416102355444464034512896"
+          ],
+          "node_digests": [
+            "e5518c464229acb82716ce8aa5e658314e316bc7a1dd8d9eada2393a31629994",
+            "f75560973d4aa3d7361ab58da943c74a27fdc782d88e8e0a26f308625cfac8dd"
+          ],
+          "critical_attachment": false,
+          "upper_attachment": false,
+          "seconds": 18.993,
+          "slabs": 256,
+          "amplitude_bounds": [
+            "1/16384",
+            "4095906992471546818838905386514069880696285172824816277/3138550867693340381917894711603833208051177722232017256448"
+          ],
+          "weighted_contraction_upper": "0.143781708326",
+          "gain_slope_lower": "8323.406993736281",
+          "trace_lower": "0.918073676298",
+          "divergence_upper": "-41.130214699698",
+          "safety_margin_lower": "3.153439799130",
+          "guard_cover_cells": 330
+        }
+      ]
+    },
+    {
+      "path": "slab-0.ndjson",
+      "purpose": "192-cell replay mesh; first cell and critical attachment",
+      "exit_code": 0,
+      "completed": true,
+      "cells": [
+        {
+          "status": "certified",
+          "index": 0,
+          "endpoints": [
+            "1/16384",
+            "40684238030644643312144440659727701639593681714958318229/602601766597121353328235784627935975945826122668547313238016"
+          ],
+          "node_digests": [
+            "d803be17af9d3ba5227b3ea51aa3cf8e1be4faced9422ac2605516b9758bf037",
+            "8bc2b1903a285a39c7a537597edf5d4946d3b02bda70b71c7ef50e37790bbeab"
+          ],
+          "critical_attachment": true,
+          "upper_attachment": false,
+          "seconds": 38.036,
+          "slabs": 192,
+          "amplitude_bounds": [
+            "1/16384",
+            "4095906992471546818838905386514069880696285172824816277/3138550867693340381917894711603833208051177722232017256448"
+          ],
+          "weighted_contraction_upper": "0.017786164230",
+          "gain_slope_lower": "9810.842856191394",
+          "trace_lower": "0.999206587879",
+          "divergence_upper": "-41.135325880850",
+          "safety_margin_lower": "3.154129137439",
+          "guard_cover_cells": 333
+        }
+      ]
+    },
+    {
+      "path": "slab-191.ndjson",
+      "purpose": "192-cell replay mesh; last cell and upper attachment",
+      "exit_code": 0,
+      "completed": true,
+      "cells": [
+        {
+          "status": "certified",
+          "index": 191,
+          "endpoints": [
+            "782509797504673678505525722202581135860942810399812859179/602601766597121353328235784627935975945826122668547313238016",
+            "4095906992471546818838905386514069880696285172824816277/3138550867693340381917894711603833208051177722232017256448"
+          ],
+          "node_digests": [
+            "567422e32cdca71585f6de49046d54f6ca85238a9344c6d6525afb1e8df28cf3",
+            "16cd743a8e197095286ef8a333b83b6014d8d2e31c01ec3f8a83576248447d16"
+          ],
+          "critical_attachment": false,
+          "upper_attachment": true,
+          "seconds": 41.158,
+          "slabs": 192,
+          "amplitude_bounds": [
+            "1/16384",
+            "4095906992471546818838905386514069880696285172824816277/3138550867693340381917894711603833208051177722232017256448"
+          ],
+          "weighted_contraction_upper": "0.398676694905",
+          "gain_slope_lower": "4936.917779992421",
+          "trace_lower": "0.687670597120",
+          "divergence_upper": "-41.115593254407",
+          "safety_margin_lower": "3.152588440526",
+          "guard_cover_cells": 333
+        }
+      ]
+    }
+  ],
+  "finite_trials_completed": 3,
+  "timeouts": 0,
+  "counterexamples_found": 0,
+  "production_mesh": {
+    "status": "partial",
+    "slabs": 192,
+    "certified_locally": [
+      0,
+      191
+    ],
+    "anchors_attached": true,
+    "assembly_exit_code": 3,
+    "remaining_unscanned_locally": 190
+  }
+}

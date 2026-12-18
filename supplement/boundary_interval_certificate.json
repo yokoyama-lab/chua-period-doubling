@@ -1,0 +1,57 @@
+{
+  "boundary_interval_exact": [
+    "-42547019801/13421772800",
+    "-42547019751/13421772800"
+  ],
+  "boundary_half_width_exact": "2^-29",
+  "left_critical_gain": [
+    "15.282030238446",
+    "15.282030479719"
+  ],
+  "right_critical_gain": [
+    "15.282031218471",
+    "15.282031459744"
+  ],
+  "critical_gain": [
+    "15.282030238446",
+    "15.282031459744"
+  ],
+  "critical_gain_derivative_wrt_boundary": [
+    "77.877279690428",
+    "448.269773287094"
+  ],
+  "noncritical_multiplier": [
+    "-0.042648502678",
+    "0.042648481474"
+  ],
+  "critical_multiplier_derivative_wrt_gain": [
+    "-7.090260219168",
+    "-1.752534637630"
+  ],
+  "initial_safety_margin": [
+    "3.154195919194",
+    "3.154195925010"
+  ],
+  "predictor_defect_upper_dyadic_numerator": 325548929432071142597811280841949487455614482403134,
+  "correction_radius_dyadic_numerator_max": 757245351020029027827570369014891803480874286430184,
+  "weighted_contraction_upper": "0.996397276119",
+  "dyadic_denominator": 6277101735386680763835789423207666416102355444464034512896,
+  "guard_cover_cells": [
+    2,
+    15,
+    32,
+    13,
+    10,
+    15,
+    5,
+    13,
+    10,
+    17,
+    4
+  ],
+  "unit_eigenvector_cubic_coefficient": [
+    "-84625.901312412679",
+    "-3875.724380536258"
+  ],
+  "cubic_subcells": 32
+}

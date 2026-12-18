@@ -1,0 +1,63 @@
+{
+  "cycles": [
+    {
+      "gain": 15.2,
+      "segments": 11,
+      "period": [
+        "10.816300063887",
+        "10.816300145844"
+      ],
+      "characteristic_at_minus_one": [
+        "0.353666672834",
+        "0.367881435011"
+      ],
+      "jury_lower": [
+        "0.353666672834",
+        "1.632118568085",
+        "0.994633437507"
+      ],
+      "attracting": true,
+      "unstable": false
+    },
+    {
+      "gain": 15.3,
+      "segments": 11,
+      "period": [
+        "10.821587350694",
+        "10.821587432651"
+      ],
+      "characteristic_at_minus_one": [
+        "-0.090770658591",
+        "-0.063354216431"
+      ],
+      "jury_lower": [
+        "-0.090770658591",
+        "2.063354219926",
+        "0.988469034783"
+      ],
+      "attracting": false,
+      "unstable": true
+    },
+    {
+      "gain": 15.3,
+      "segments": 22,
+      "period": [
+        "21.641074707704",
+        "21.641074707745"
+      ],
+      "characteristic_at_minus_one": [
+        "1.678959442553",
+        "1.692907483963"
+      ],
+      "jury_lower": [
+        "1.678959442553",
+        "0.307092516038",
+        "0.994679514563"
+      ],
+      "attracting": true,
+      "unstable": false,
+      "distinct_filter_on_entries": true
+    }
+  ],
+  "numerical_minus_one_gain": 15.282030849092424
+}

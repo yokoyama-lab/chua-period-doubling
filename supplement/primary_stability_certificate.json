@@ -1,0 +1,17 @@
+{
+  "attracting_gain_interval": [
+    "15.282029895421",
+    "15.282030849094"
+  ],
+  "det_I_plus_DP_derivative": [
+    "-6.653261909266",
+    "-1.982521204021"
+  ],
+  "integral_divergence": [
+    "-20.567859689061",
+    "-20.567858895623"
+  ],
+  "section_safety_margin_lower": "3.154195921722",
+  "contraction_upper": "0.004377144180",
+  "guard_cover_cells": 136
+}

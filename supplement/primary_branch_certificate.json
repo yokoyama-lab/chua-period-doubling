@@ -1,0 +1,22 @@
+[
+  {
+    "anchor": "Figure 6",
+    "gain_interval": [
+      "14.999998000001",
+      "15.000001999999"
+    ],
+    "correction_radius_upper": "0.000000133157",
+    "contraction_upper": "0.278020906890",
+    "guard_cover_cells": 133
+  },
+  {
+    "anchor": "critical orbit",
+    "gain_interval": [
+      "15.282020849095",
+      "15.282040849094"
+    ],
+    "correction_radius_upper": "0.000000081476",
+    "contraction_upper": "0.104935397823",
+    "guard_cover_cells": 136
+  }
+]

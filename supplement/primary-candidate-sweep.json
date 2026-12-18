@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "objects": "quantized shooting proposals, not certified orbit periods",
+  "gain_range": [
+    "15",
+    "153/10"
+  ],
+  "nodes": 1537,
+  "neighbor_pairs": 1536,
+  "nonpositive_durations": [],
+  "nonincreasing_neighbor_period_sums": [],
+  "smallest_neighbor_period_slope_rational": "103365059945/2199023255552",
+  "candidate_sha256": {
+    "chunk-600.json": "3d90c12c03de6fe051f4ae645b53792fb67f355a5d1222e7474e3bdaa62fd049",
+    "chunk-601.json": "a5d2ab5c6ff6854efeebcf470da910b7d6ac2a3dcdc662fd79f412d471eb5d92",
+    "chunk-602.json": "b72cfcee4122e889da7a413904b652fbccbcf8a085513ca4aee8fc6aa7ea60cd",
+    "chunk-603.json": "7e3121bdbc61bb99276b2e2fff84de55ae3d5602fded575c85f51632bf4ab62a",
+    "chunk-604.json": "ff91d98d5606463b3e9cf459e471291e64fbbe9e35f0323eeba31918e511857c",
+    "chunk-605.json": "9dc3704f1177c8a30c5684bb2597759b812b4ab02ced793c904cc4e8be01deb6",
+    "chunk-606.json": "2d9e230a5f268b3514dc31470c5ec96445a3b0d21668fc363b37d67c3238aeec",
+    "chunk-607.json": "b4fb0ffc6e6b6e113b59ec2e2363e54e423370e6f981336d108f6239761f02dd",
+    "chunk-608.json": "1ccfec69d0e687610612120f26247bca40bb07c34aeb8ea5937f3a3ff0067d56",
+    "chunk-609.json": "c7e7b2908de12fa9e53e76d123360796bf414371c814c461d70b3381eb155fe6",
+    "chunk-610.json": "261be28064f7a3f50d2aa308cf3d688007674c0a8c0311f375a1f6cf38f39a1b",
+    "chunk-611.json": "8cbec3eb405e3e10a08b84cd5b04e8ff69a038d348448462e64ec7296d09c42d"
+  }
+}

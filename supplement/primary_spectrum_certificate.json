@@ -1,0 +1,23 @@
+{
+  "quantity": "spectrum",
+  "range": [
+    "15",
+    "153/10"
+  ],
+  "source_branch_sha256": "0787f1abc2592703f2013ffbeec41bd9904cd15ffa76a2aa90c89c1c0b57ab38",
+  "candidate_slabs_executed": 193,
+  "pieces_executed": 201,
+  "counterexamples": [],
+  "unresolved": [],
+  "status": "complete",
+  "critical_window": [
+    "152820307/10000000",
+    "15282031/1000000"
+  ],
+  "G_prime": [
+    "-5464993987093/1000000000000",
+    "-3147557052163/1000000000000"
+  ],
+  "left_G_lower": "36129/500000000000",
+  "right_minus_G_lower": "91879/250000000000"
+}

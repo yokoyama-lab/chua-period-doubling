@@ -1,0 +1,23 @@
+{
+  "segments": 11,
+  "period_lower": "10.797627286626",
+  "period_upper": "10.797627368583",
+  "shooting_radius": "0.000000003726",
+  "shooting_residual_upper": "0.000000000001",
+  "shooting_contraction_upper": "0.002405332838",
+  "guard_cover_cells": [
+    2,
+    13,
+    31,
+    13,
+    10,
+    15,
+    5,
+    13,
+    10,
+    17,
+    4
+  ],
+  "return_derivative_power": 3,
+  "return_derivative_power_norm_upper": "0.806272671056"
+}

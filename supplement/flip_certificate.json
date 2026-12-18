@@ -1,0 +1,48 @@
+{
+  "critical_gain": [
+    "15.282030849094",
+    "15.282030849095"
+  ],
+  "period": [
+    "10.820726159365",
+    "10.820726159366"
+  ],
+  "other_multiplier": [
+    "-0.000000001169",
+    "-0.000000001168"
+  ],
+  "critical_multiplier_slope": [
+    "-4.302509234239",
+    "-4.302509234233"
+  ],
+  "second_iterate_cubic_coefficient": [
+    "-787538.026814038594",
+    "-787537.975244117710"
+  ],
+  "unit_eigenvector_cubic_coefficient": [
+    "-44250.624705419742",
+    "-44250.621807780341"
+  ],
+  "critical_shooting_radius": "2^-128",
+  "critical_shooting_defect_upper_dyadic_numerator": 1472371329,
+  "dyadic_denominator": 6277101735386680763835789423207666416102355444464034512896,
+  "critical_shooting_contraction_upper": "0.000000000012",
+  "filter_activations_per_period": 1,
+  "initial_safety_margin": [
+    "3.154195922101",
+    "3.154195922102"
+  ],
+  "guard_cover_cells": [
+    2,
+    15,
+    32,
+    13,
+    10,
+    15,
+    5,
+    13,
+    10,
+    17,
+    4
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "boundary_interval_exact": [
+    "-10636754969/3355443200",
+    "-10636754919/3355443200"
+  ],
+  "boundary_half_width_exact": "2^-27",
+  "attracting_cycles": [
+    {
+      "gain_exact": "15",
+      "segments": 11,
+      "period": [
+        "10.797626008128",
+        "10.797628647081"
+      ],
+      "weighted_contraction_upper": "0.129244353180",
+      "section_safety_margin_lower": "3.154766420968",
+      "return_trace": [
+        "0.525137208663",
+        "0.525177099267"
+      ],
+      "integral_divergence": [
+        "-20.647014515618",
+        "-20.647010433541"
+      ],
+      "guard_cover_cells": [
+        2,
+        13,
+        66,
+        13,
+        10,
+        15,
+        5,
+        13,
+        10,
+        17,
+        4
+      ]
+    },
+    {
+      "gain_exact": "76/5",
+      "segments": 11,
+      "period": [
+        "10.816299640032",
+        "10.816300569699"
+      ],
+      "weighted_contraction_upper": "0.017015700485",
+      "section_safety_margin_lower": "3.154819281970",
+      "return_trace": [
+        "-0.639234728722",
+        "-0.639217166594"
+      ],
+      "integral_divergence": [
+        "-20.597243928852",
+        "-20.597241281866"
+      ],
+      "guard_cover_cells": [
+        2,
+        14,
+        64,
+        13,
+        10,
+        15,
+        5,
+        13,
+        10,
+        17,
+        4
+      ]
+    },
+    {
+      "gain_exact": "153/10",
+      "segments": 22,
+      "period": [
+        "21.641071476153",
+        "21.641077939295"
+      ],
+      "weighted_contraction_upper": "0.586195382001",
+      "section_safety_margin_lower": "3.152582590892",
+      "return_trace": [
+        "0.680089407455",
+        "0.691777518072"
+      ],
+      "integral_divergence": [
+        "-41.115941421110",
+        "-41.115926362543"
+      ],
+      "guard_cover_cells": [
+        2,
+        14,
+        65,
+        13,
+        10,
+        15,
+        5,
+        13,
+        10,
+        17,
+        4,
+        2,
+        15,
+        59,
+        13,
+        10,
+        15,
+        5,
+        13,
+        10,
+        17,
+        4
+      ]
+    }
+  ]
+}

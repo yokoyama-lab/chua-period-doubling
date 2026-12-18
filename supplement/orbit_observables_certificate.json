@@ -1,0 +1,102 @@
+{
+  "safety_boundary": "-317/100",
+  "normalized_time_range_per_segment": [
+    0,
+    1
+  ],
+  "minimum_margin_target_interval_width": "0.0000001",
+  "maximum_subdivision_depth": 18,
+  "status": "verified",
+  "cycles": [
+    {
+      "gain": "15",
+      "segments": 11,
+      "active_segments": [
+        3
+      ],
+      "period": [
+        "10.797627286626",
+        "10.797627368583"
+      ],
+      "active_time": [
+        "0.059581006607",
+        "0.059581014059"
+      ],
+      "active_time_fraction": [
+        "0.005517972103",
+        "0.005517972836"
+      ],
+      "minimum_safety_margin": [
+        "0.028200355997",
+        "0.028200451631"
+      ],
+      "minimum_margin_candidate_segments": [
+        4
+      ],
+      "margin_cover_cells": [
+        1,
+        8,
+        1,
+        47,
+        5,
+        4,
+        2,
+        4,
+        4,
+        11,
+        1
+      ]
+    },
+    {
+      "gain": "153/10",
+      "segments": 22,
+      "active_segments": [
+        3,
+        14
+      ],
+      "period": [
+        "21.641074707704",
+        "21.641074707745"
+      ],
+      "active_time": [
+        "0.108097021703",
+        "0.108097021707"
+      ],
+      "active_time_fraction": [
+        "0.004994993232",
+        "0.004994993233"
+      ],
+      "minimum_safety_margin": [
+        "0.027479800925",
+        "0.027479884235"
+      ],
+      "minimum_margin_candidate_segments": [
+        4
+      ],
+      "margin_cover_cells": [
+        1,
+        8,
+        1,
+        48,
+        5,
+        4,
+        2,
+        4,
+        5,
+        11,
+        1,
+        1,
+        7,
+        1,
+        21,
+        5,
+        4,
+        2,
+        4,
+        4,
+        11,
+        1
+      ]
+    }
+  ]
+}

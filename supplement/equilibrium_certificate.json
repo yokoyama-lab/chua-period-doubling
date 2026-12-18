@@ -1,0 +1,119 @@
+{
+  "boundary": "-317/100",
+  "gain_scope": "lambda > 0",
+  "checked_regimes": 6,
+  "admissible_regimes": 4,
+  "cases": [
+    {
+      "diode": -1,
+      "active": false,
+      "state": [
+        "-3/2",
+        "0",
+        "3/2"
+      ],
+      "status": "admissible",
+      "characteristic_coefficients": [
+        "1",
+        "25/7",
+        "55/7",
+        "1800/49"
+      ],
+      "routh_first_column": [
+        "1",
+        "25/7",
+        "-17/7",
+        "1800/49"
+      ],
+      "eigenvalues_with_positive_real_part": 2
+    },
+    {
+      "diode": -1,
+      "active": true,
+      "state": [
+        "2519/500",
+        "467/250",
+        "-317/100"
+      ],
+      "status": "outside_diode"
+    },
+    {
+      "diode": 0,
+      "active": false,
+      "state": [
+        "0",
+        "0",
+        "0"
+      ],
+      "status": "admissible",
+      "characteristic_coefficients": [
+        "1",
+        "-2/7",
+        "4",
+        "-900/49"
+      ],
+      "routh_first_column": [
+        "1",
+        "-2/7",
+        "-422/7",
+        "-900/49"
+      ],
+      "eigenvalues_with_positive_real_part": 1
+    },
+    {
+      "diode": 0,
+      "active": true,
+      "state": [
+        "2219/800",
+        "-317/800",
+        "-317/100"
+      ],
+      "status": "outside_diode"
+    },
+    {
+      "diode": 1,
+      "active": false,
+      "state": [
+        "3/2",
+        "0",
+        "-3/2"
+      ],
+      "status": "admissible",
+      "characteristic_coefficients": [
+        "1",
+        "25/7",
+        "55/7",
+        "1800/49"
+      ],
+      "routh_first_column": [
+        "1",
+        "25/7",
+        "-17/7",
+        "1800/49"
+      ],
+      "eigenvalues_with_positive_real_part": 2
+    },
+    {
+      "diode": 1,
+      "active": true,
+      "state": [
+        "1919/500",
+        "167/250",
+        "-317/100"
+      ],
+      "status": "admissible",
+      "characteristic_factors": [
+        [
+          "1",
+          "lambda"
+        ],
+        [
+          "1",
+          "25/7",
+          "-45/7"
+        ]
+      ],
+      "eigenvalues_with_positive_real_part": 1
+    }
+  ]
+}

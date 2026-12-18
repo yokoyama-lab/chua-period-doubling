@@ -1,0 +1,43 @@
+{
+  "timeout_seconds_per_trial": 25,
+  "trials": [
+    {
+      "open_section_radius_bits": 28,
+      "command": [
+        "certify_figure6_trap.py",
+        "--return-radius-bits",
+        "28"
+      ],
+      "counterexample_found": false,
+      "status": "completed",
+      "certificate": "figure6_trap_certificate.json",
+      "trap_radius_bits": 32,
+      "elapsed_seconds": 5.178
+    },
+    {
+      "open_section_radius_bits": 29,
+      "command": [
+        "certify_figure6_trap.py",
+        "--return-radius-bits",
+        "29"
+      ],
+      "counterexample_found": false,
+      "status": "completed",
+      "certificate": "figure6_trap_certificate_2neg33.json",
+      "trap_radius_bits": 33,
+      "elapsed_seconds": 4.449
+    },
+    {
+      "open_section_radius_bits": 27,
+      "command": [
+        "certify_figure6_trap.py",
+        "--return-radius-bits",
+        "27"
+      ],
+      "counterexample_found": null,
+      "status": "bound_inconclusive",
+      "diagnostic": "ArithmeticError: three-return contraction failed at radius 2^-27: 1.147238116193",
+      "elapsed_seconds": 3.743
+    }
+  ]
+}

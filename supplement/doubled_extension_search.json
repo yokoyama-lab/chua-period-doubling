@@ -1,0 +1,168 @@
+{
+  "scope": "finite trials of the amplitude-window verifier at the two existing anchors",
+  "status": "completed",
+  "counterexamples_found": 0,
+  "important_limit": "A failed bound leaves that candidate window undecided. The search does not scan the gap or prove it contains no counterexamples.",
+  "trials": [
+    {
+      "anchor": "upper",
+      "bits": 29,
+      "predictor": "linear",
+      "variant": "original anchor box",
+      "outcome": "verification_inconclusive",
+      "test": "return trace"
+    },
+    {
+      "anchor": "upper",
+      "bits": 29,
+      "predictor": "linear",
+      "variant": "refined box with separate full event check",
+      "outcome": "timeout",
+      "wall_limit_seconds": 18
+    },
+    {
+      "anchor": "upper",
+      "bits": 29,
+      "predictor": "linear",
+      "variant": "refined box with point return linearization",
+      "outcome": "certified"
+    },
+    {
+      "anchor": "critical",
+      "bits": 15,
+      "predictor": "linear",
+      "outcome": "certified"
+    },
+    {
+      "anchor": "upper",
+      "bits": 22,
+      "predictor": "linear",
+      "outcome": "certified"
+    },
+    {
+      "anchor": "critical",
+      "bits": 14,
+      "predictor": "linear",
+      "outcome": "verification_inconclusive",
+      "test": "return trace",
+      "enclosure": [
+        "-4.403092677487",
+        "6.402609630780"
+      ]
+    },
+    {
+      "anchor": "upper",
+      "bits": 21,
+      "predictor": "linear",
+      "outcome": "certified"
+    },
+    {
+      "anchor": "critical",
+      "bits": 14,
+      "predictor": "quartic",
+      "outcome": "certified",
+      "certificate": "doubled_extension_critical.json"
+    },
+    {
+      "anchor": "upper",
+      "bits": 20,
+      "predictor": "quartic",
+      "outcome": "certified",
+      "gain_interval_inward": [
+        "15.299972641602",
+        "15.300027382027"
+      ]
+    },
+    {
+      "anchor": "critical",
+      "bits": 13,
+      "predictor": "quartic",
+      "outcome": "verification_inconclusive",
+      "test": "gain derivative sign",
+      "enclosure": [
+        "-23402.582236912298",
+        "43494.314350254920"
+      ]
+    },
+    {
+      "anchor": "upper",
+      "bits": 19,
+      "predictor": "quartic",
+      "outcome": "verification_inconclusive",
+      "test": "gain derivative sign",
+      "enclosure": [
+        "-5784.282888976232",
+        "27711.803972793553"
+      ]
+    },
+    {
+      "anchor": "critical",
+      "bits": 13,
+      "predictor": "quartic",
+      "derivative_subintervals": 4,
+      "outcome": "verification_inconclusive",
+      "test": "return trace",
+      "enclosure": [
+        "-11.172516548340",
+        "13.170583828132"
+      ]
+    },
+    {
+      "anchor": "upper",
+      "bits": 19,
+      "predictor": "quartic",
+      "derivative_subintervals": 4,
+      "outcome": "certified",
+      "gain_interval_inward": [
+        "15.299945306825",
+        "15.300054787693"
+      ]
+    },
+    {
+      "anchor": "critical",
+      "bits": 13,
+      "predictor": "quartic",
+      "derivative_subintervals": 4,
+      "trace_subintervals": 4,
+      "outcome": "verification_inconclusive",
+      "test": "return trace",
+      "enclosure": [
+        "-10.916702695980",
+        "12.912716354316"
+      ]
+    },
+    {
+      "anchor": "upper",
+      "bits": 18,
+      "predictor": "quartic",
+      "derivative_subintervals": 4,
+      "outcome": "certified",
+      "certificate": "doubled_extension_upper.json"
+    },
+    {
+      "anchor": "upper",
+      "bits": 17,
+      "predictor": "quartic",
+      "derivative_subintervals": 4,
+      "outcome": "verification_inconclusive",
+      "test": "weighted contraction inclusion",
+      "reported_approximate_q": "0.946177",
+      "reported_approximate_defect": "2.0389e-10",
+      "reported_approximate_radius": "6.11671e-10"
+    }
+  ],
+  "full_bridge": {
+    "outcome": "not_scanned",
+    "absolute_gain_gap": [
+      "15.282068271905",
+      "15.299890708095"
+    ],
+    "next_check": "Follow a finite shared grid of amplitude nodes and certify overlapping tubes with a common uniqueness witness at every node. Subdivide parameter ranges for the gain derivative test when a whole-window enclosure is inconclusive."
+  },
+  "outcomes": {
+    "trials": 16,
+    "verification_inconclusive": 7,
+    "timeout": 1,
+    "certified": 8
+  }
+}

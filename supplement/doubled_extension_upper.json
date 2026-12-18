@@ -1,0 +1,35 @@
+{
+  "anchor": "upper",
+  "predictor": "quartic",
+  "derivative_subintervals": 4,
+  "amplitude_interval_outward": [
+    "0.001305031259",
+    "0.001312660655"
+  ],
+  "amplitude_interval_dyadic_numerators": [
+    8191813984943093637677810773028139761392570345649632554,
+    8239704470595152664501509117626586923380655943217870122
+  ],
+  "dyadic_denominator": 6277101735386680763835789423207666416102355444464034512896,
+  "gain_derivative": [
+    "3671.609502196847",
+    "18258.951055730214"
+  ],
+  "gain_interval_inward": [
+    "15.299890708095",
+    "15.300109669977"
+  ],
+  "left_gain_margin_lower": "0.000109291905",
+  "right_gain_margin_lower": "0.000109669977",
+  "weighted_contraction_upper": "0.472679433289",
+  "trace": [
+    "0.683522126907",
+    "0.688341262647"
+  ],
+  "integral_divergence": [
+    "-41.116599060394",
+    "-41.115268518029"
+  ],
+  "guard_cover_cells": 333,
+  "section_safety_margin_lower": "3.152576954856"
+}

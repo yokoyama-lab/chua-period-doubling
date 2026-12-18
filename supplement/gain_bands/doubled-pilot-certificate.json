@@ -1,0 +1,29 @@
+{
+    "status": "anchored_partial_range",
+    "input_sha256": "6f76db212791787edb9270a92391efc7e99e66f249801f59bd7e3c4122a9b247",
+    "branch": "doubled",
+    "gain_range": [
+        "38249/2500",
+        "153/10"
+    ],
+    "boundary_range": [
+        "-10636754969/3355443200",
+        "-10636754919/3355443200"
+    ],
+    "certified_cells": 4,
+    "cells": 4,
+    "joined_edges": 3,
+    "unjoined_edges": [],
+    "nominal_anchor_matches": true,
+    "anchor_connected_range": [
+        "38249/2500",
+        "153/10"
+    ],
+    "guard_cells": 1328,
+    "contraction_upper": "15117530263/1000000000000",
+    "inconclusive": [],
+    "timed_out": [],
+    "unreported": [],
+    "antiperiodic_error_upper": "27437489819/1000000000000",
+    "divergence_upper": "-41115926338471/1000000000000"
+}

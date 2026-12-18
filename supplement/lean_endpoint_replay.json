@@ -1,0 +1,214 @@
+{
+  "cases_expected": 24,
+  "timeout_seconds_per_process": 60,
+  "batch_size": 4,
+  "build": [
+    {
+      "module": "Dyadic",
+      "status": "completed"
+    },
+    {
+      "module": "MatrixExpBounds",
+      "status": "completed"
+    },
+    {
+      "module": "DyadicMatrixExp",
+      "status": "completed"
+    },
+    {
+      "module": "ScaledMatrixExp",
+      "status": "completed"
+    },
+    {
+      "module": "CenteredMatrixExp",
+      "status": "completed"
+    },
+    {
+      "module": "TabulatedMatrixExp",
+      "status": "completed"
+    },
+    {
+      "module": "Shooting",
+      "status": "completed"
+    },
+    {
+      "module": "DyadicShooting",
+      "status": "completed"
+    },
+    {
+      "module": "DyadicShootingJacobian",
+      "status": "completed"
+    }
+  ],
+  "cases": [
+    {
+      "case": "rotation-wide-time",
+      "status": "matched",
+      "endpoints": 8
+    },
+    {
+      "case": "fractional-point-time",
+      "status": "matched",
+      "endpoints": 8
+    },
+    {
+      "case": "figure6-segment-01-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-01-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-02-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-02-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-03-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-03-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-04-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-04-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-05-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-05-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-06-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-06-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-07-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-07-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-08-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-08-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-09-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-09-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-10-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-10-box",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-11-point",
+      "status": "matched",
+      "endpoints": 32
+    },
+    {
+      "case": "figure6-segment-11-box",
+      "status": "matched",
+      "endpoints": 32
+    }
+  ],
+  "shooting": {
+    "status": "matched",
+    "residual_coordinates": 44,
+    "preconditioned_coordinates": 44,
+    "defect_numerator": 1889315260206199244477337024056510402946211798,
+    "defect_denominator": 6277101735386680763835789423207666416102355444464034512896
+  },
+  "lean_version": "Lean (version 4.31.0, x86_64-unknown-linux-gnu, commit 68218e876d2a38b1985b8590fff244a83c321783, Release)",
+  "jacobian": {
+    "status": "matched",
+    "batches": [
+      {
+        "segments": [
+          1,
+          2,
+          3
+        ],
+        "status": "completed"
+      },
+      {
+        "segments": [
+          4,
+          5,
+          6
+        ],
+        "status": "completed"
+      },
+      {
+        "segments": [
+          7,
+          8,
+          9
+        ],
+        "status": "completed"
+      },
+      {
+        "segments": [
+          10,
+          11
+        ],
+        "status": "completed"
+      }
+    ],
+    "jacobian_endpoints": 3872,
+    "error_matrix_endpoints": 3872,
+    "contraction_numerator": 15098518926135227959440701996651087903933538689547560413,
+    "contraction_denominator": 6277101735386680763835789423207666416102355444464034512896,
+    "contraction_inclusion": true
+  }
+}

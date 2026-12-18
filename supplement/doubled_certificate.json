@@ -1,0 +1,20 @@
+{
+  "squared_amplitude_upper": "2^-33",
+  "gain_derivative": [
+    "8230.791387741893",
+    "11859.058760383296"
+  ],
+  "gain_span_lower": "0.000000958190",
+  "trace": [
+    "0.790937918856",
+    "1.209041955960"
+  ],
+  "integral_divergence": [
+    "-41.136280433454",
+    "-41.135154741281"
+  ],
+  "contraction_upper": "0.588473632001",
+  "correction_radius_upper": "0.000000000105",
+  "guard_cover_cells": 334,
+  "section_safety_margin_lower": "3.154185365043"
+}

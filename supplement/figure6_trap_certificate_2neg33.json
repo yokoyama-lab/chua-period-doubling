@@ -1,0 +1,33 @@
+{
+  "status": "verified",
+  "gain": "15",
+  "safety_boundary": "-317/100",
+  "section_center_scaled": [
+    5025420034611360384372126291580538204948188900727629807616,
+    0,
+    -95622412538047741265732374966051077452107352177039638528
+  ],
+  "scale": 6277101735386680763835789423207666416102355444464034512896,
+  "open_section_radius_scale": 11692013098647223345629478661730264157247460343808,
+  "trap_radius_scale": 730750818665451459101842416358141509827966271488,
+  "fixed_point_center_error_upper": "0.000000000001",
+  "open_shooting_defect_upper": "0.487176773613",
+  "open_shooting_contraction_upper": "0.011701459312",
+  "guard_cover_cells": [
+    2,
+    13,
+    66,
+    13,
+    10,
+    15,
+    5,
+    13,
+    10,
+    17,
+    4
+  ],
+  "return_derivative_norm_upper": "2.868822607763",
+  "triple_return_derivative_norm_upper": "0.879102604918",
+  "triple_return_image_radius_upper": "0.000000000103",
+  "triple_return_image_radius_scale_upper": 645963725505387033108045938850360277650351520944
+}
